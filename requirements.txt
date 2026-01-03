@@ -1,0 +1,32 @@
+# Python 3.10 requirements for ROS 2 Humble based humanoid robotics system
+
+# ROS 2 Python packages
+rclpy>=3.0.0
+ros2cli>=0.9.0
+std_msgs>=3.0.0
+sensor_msgs>=4.0.0
+geometry_msgs>=4.0.0
+nav_msgs>=4.0.0
+tf2_ros>=0.22.0
+
+# AI/ML dependencies for VLA and NVIDIA Isaac
+torch>=1.13.0
+torchvision>=0.14.0
+transformers>=4.21.0
+openai>=0.27.0
+numpy>=1.21.0
+opencv-python>=4.6.0
+scipy>=1.9.0
+
+# Speech recognition
+SpeechRecognition>=3.8.1
+pyaudio>=0.2.11
+vosk>=0.3.45
+
+# Computer vision
+Pillow>=9.0.0
+matplotlib>=3.5.0
+
+# Utilities
+pyyaml>=6.0
+requests>=2.28.0
